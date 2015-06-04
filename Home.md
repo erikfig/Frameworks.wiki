@@ -1,16 +1,16 @@
 # Bem vindo a Wiki do meu Framework de estudo!
 
+## Sobre esta documentação
+
+Ela se refere ao framework do [branch 2.0](https://github.com/erikfig/Frameworks/tree/2.0) e é apenas um rascunho por enquanto, ainda preciso revisar, mas já vai ajudar a muita gente, este framework é apenas um estudo e não deve ser usado em produção.
+
+Ainda não defini o nome do framework, pensei talvez em **WDBr Framework**
+
 ## Instalar
 
 Para instalar é simples, apenas baixe utilizando o botão Download ZIP ai do lado, ou clone este repositório (prefira esta segunda opção).
 
-Para clonar você vai precisar do Git instalado localmente, em seguida execute um dos comandos a baixo
-
-### Versão 1
-
-    git clone git@github.com:erikfig/Frameworks.git
-
-### Versão 2
+Para clonar você vai precisar do Git instalado localmente, em seguida execute os comandos a baixo
 
 São vários comandos, coloquei 1 por linha, execute todos.
 
